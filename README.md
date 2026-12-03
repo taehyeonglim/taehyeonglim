@@ -102,7 +102,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg">
-  <img alt="Open source — twenty-two public repositories across agents, research tools, edtech, and culture" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg" width="100%">
+  <img alt="Open source — twenty-one public repositories across agents, research tools, edtech, and culture" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg" width="100%">
 </picture>
 
 - **[learning-map-mcp](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp)** — 한국 초등 2022 개정 교육과정 학습 그래프 MCP 서버 (성취기준 원문 수록) `Claude Code`<br>
@@ -141,8 +141,6 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/military-otaku.svg" width="460" alt="military-otaku progress">
 - **[odyssey](https://github.com/taehyeonglim/odyssey)** — 호메로스 《일리아드》·《오디세이아》의 서사를 탐험하는 인터랙티브 고전 아카이브 `Antigravity`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/odyssey.svg" width="460" alt="odyssey progress">
-- **[edtech-historytoon](https://github.com/taehyeonglim/edtech-historytoon)** — 교육공학 인물들의 생애와 저작을 근거 기반으로 따라 읽는 다큐멘터리 그래픽노블 (멀티에이전트 편집 하네스) `Codex`<br>
-  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/edtech-historytoon.svg" width="460" alt="edtech-historytoon progress">
 - **[kaeim-network](https://github.com/taehyeonglim/kaeim-network)** — 『교육정보미디어연구』 연구자·연구분야·공저·인용 네트워크 시각화 `Codex`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/kaeim-network.svg" width="460" alt="kaeim-network progress">
 - **[jnue-elementary](https://github.com/taehyeonglim/jnue-elementary)** — 전주교대 초등교육과 LAMP 전공홍보 랜딩페이지 `Claude Code`<br>
@@ -151,7 +149,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-teacher-day.svg" width="460" alt="jnue-teacher-day progress">
 
 <details>
-<summary><b>Private — 비공개 저장소 25개</b></summary>
+<summary><b>Private — 비공개 저장소 26개</b></summary>
 
 - **NERV** (private) — 1인 연구자를 위한 멀티에이전트 연구 보조 시스템 (40개 에이전트·7개 역할, 3-LLM 교차검증) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/NERV.svg" width="460" alt="NERV progress">
@@ -203,5 +201,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/atlas-launcher.svg" width="460" alt="atlas-launcher progress">
 - **tinyping-game** (private) — 아이와 한 화면에서 즐기는 티니핑 이름 맞히기 퀴즈와 캐릭터 도감 `Codex`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/tinyping-game.svg" width="460" alt="tinyping-game progress">
+- **edtech-historytoon** (private) — 교육공학 인물들의 생애와 저작을 근거 기반으로 따라 읽는 다큐멘터리 그래픽노블 (멀티에이전트 편집 하네스) `Codex`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/edtech-historytoon.svg" width="460" alt="edtech-historytoon progress">
 
 </details>

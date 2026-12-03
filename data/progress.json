@@ -17,7 +17,6 @@
   "ww2": { "phase": 5, "status": "active" },
   "military-otaku": { "phase": 5, "status": "active" },
   "odyssey": { "phase": 5, "status": "active" },
-  "edtech-historytoon": { "phase": 3, "status": "active" },
   "kaeim-network": { "phase": 5, "status": "active" },
   "jnue-elementary": { "phase": 5, "status": "active" },
   "jnue-teacher-day": { "phase": 5, "status": "active" },
@@ -45,5 +44,6 @@
   "lyricistation": { "phase": 2, "status": "standby" },
   "nerv-launcher": { "phase": 4, "status": "active" },
   "atlas-launcher": { "phase": 3, "status": "active" },
-  "tinyping-game": { "phase": 5, "status": "active" }
+  "tinyping-game": { "phase": 5, "status": "active" },
+  "edtech-historytoon": { "phase": 3, "status": "active" }
 }
