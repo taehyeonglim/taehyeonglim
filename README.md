@@ -7,7 +7,7 @@
 </picture>
 
 <a href="https://taehyeonglim.github.io/nerv-whitepaper/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-whitepaper-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-whitepaper-light.svg"><img alt="NERV Whitepaper" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-whitepaper-light.svg"></picture></a>
-<a href="https://taehyeonglim.github.io/nerv-whitepaper/05-agents/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"><img alt="46 AI agents" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"></picture></a>
+<a href="https://taehyeonglim.github.io/nerv-whitepaper/05-agents/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"><img alt="40 AI agents" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"></picture></a>
 <a href="https://taehyeonglim.github.io/nerv-whitepaper/07-systems/magi-gate/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-magi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-magi-light.svg"><img alt="MAGI validation" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-magi-light.svg"></picture></a>
 <a href="https://taehyeonglim.github.io/nerv-heroines-webtoon/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-webtoon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-webtoon-light.svg"><img alt="NERV Heroines Webtoon" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-webtoon-light.svg"></picture></a>
 
@@ -33,11 +33,11 @@ https://github.com/user-attachments/assets/cca3bef6-33c9-4a44-9ee2-57ece2ba4adc
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-light.svg">
-    <img alt="NERV System Whitepaper — a 46-agent AI co-scientist system" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-light.svg" width="100%">
+    <img alt="NERV System Whitepaper — a 40-agent AI co-scientist system" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-light.svg" width="100%">
   </picture>
 </a>
 
-**[NERV](https://taehyeonglim.github.io/nerv-whitepaper/)** orchestrates 46 specialized agents to run complex research workflows alongside a human through role-based coordination and autonomous MAGI cross-validation.
+**[NERV](https://taehyeonglim.github.io/nerv-whitepaper/)** orchestrates 40 specialized agents to run complex research workflows alongside a human through role-based coordination and autonomous MAGI cross-validation.
 
 https://github.com/user-attachments/assets/5f4ba56c-4f95-4d66-a046-1c7cd6e13fd8
 
@@ -70,7 +70,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 
 단일 챗봇을 넘어 여러 AI 에이전트가 역할을 나누고, 도구와 기억을 사용하며, 서로의 결과를 검증하는 **AI 공동과학자 시스템**을 만들고 있습니다.
 
-- 46개 전문 에이전트 기반 NERV 시스템
+- 40개 전문 에이전트 기반 NERV 시스템
 - 역할 기반 멀티에이전트 오케스트레이션
 - MAGI 자율 교차검증과 인간 최종 통제
 - 장기 기억, 도구 사용, 구조화된 핸드오프
@@ -102,7 +102,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg">
-  <img alt="Open source — eighteen public repositories across agents, research tools, edtech, and culture" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg" width="100%">
+  <img alt="Open source — twenty-two public repositories across agents, research tools, edtech, and culture" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg" width="100%">
 </picture>
 
 - **[learning-map-mcp](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp)** — 한국 초등 2022 개정 교육과정 학습 그래프 MCP 서버 (성취기준 원문 수록) `Claude Code`<br>
@@ -141,11 +141,19 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/military-otaku.svg" width="460" alt="military-otaku progress">
 - **[odyssey](https://github.com/taehyeonglim/odyssey)** — 호메로스 《일리아드》·《오디세이아》의 서사를 탐험하는 인터랙티브 고전 아카이브 `Antigravity`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/odyssey.svg" width="460" alt="odyssey progress">
+- **[edtech-historytoon](https://github.com/taehyeonglim/edtech-historytoon)** — 교육공학 인물들의 생애와 저작을 근거 기반으로 따라 읽는 다큐멘터리 그래픽노블 (멀티에이전트 편집 하네스) `Codex`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/edtech-historytoon.svg" width="460" alt="edtech-historytoon progress">
+- **[kaeim-network](https://github.com/taehyeonglim/kaeim-network)** — 『교육정보미디어연구』 연구자·연구분야·공저·인용 네트워크 시각화 `Codex`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/kaeim-network.svg" width="460" alt="kaeim-network progress">
+- **[jnue-elementary](https://github.com/taehyeonglim/jnue-elementary)** — 전주교대 초등교육과 LAMP 전공홍보 랜딩페이지 `Claude Code`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-elementary.svg" width="460" alt="jnue-elementary progress">
+- **[jnue-teacher-day](https://github.com/taehyeonglim/jnue-teacher-day)** — 전주교대 초등교육과 신입생 전공탐색 체험 「오늘 하루, 내가 담임선생님」 `Claude Code`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-teacher-day.svg" width="460" alt="jnue-teacher-day progress">
 
 <details>
-<summary><b>Private — 비공개 저장소 22개</b></summary>
+<summary><b>Private — 비공개 저장소 25개</b></summary>
 
-- **NERV** (private) — 1인 연구자를 위한 멀티에이전트 연구 보조 시스템 (46개 에이전트·7개 역할, 3-LLM 교차검증) `Claude Code`<br>
+- **NERV** (private) — 1인 연구자를 위한 멀티에이전트 연구 보조 시스템 (40개 에이전트·7개 역할, 3-LLM 교차검증) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/NERV.svg" width="460" alt="NERV progress">
 - **nerv-whitepaper** (private) — NERV 아키텍처 백서 `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/nerv-whitepaper.svg" width="460" alt="nerv-whitepaper progress">
@@ -189,5 +197,11 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-faces.svg" width="460" alt="jnue-faces progress">
 - **lyricistation** (private) — 2004–2012년 음악을 원래 커버·가사·작업 후기와 함께 듣는 개인 음악 아카이브 `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/lyricistation.svg" width="460" alt="lyricistation progress">
+- **nerv-launcher** (private) — NERV를 Dock 아이콘 하나로 여는 macOS 관제실 런처 「NERV HQ」 (에이전트 상태 전술 화면 + 내장 터미널) `Claude Code`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/nerv-launcher.svg" width="460" alt="nerv-launcher progress">
+- **atlas-launcher** (private) — A.T.L.A.S. 특강 지도를 여는 네이티브 macOS 런처 (SwiftPM + WKWebView) `Claude Code`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/atlas-launcher.svg" width="460" alt="atlas-launcher progress">
+- **tinyping-game** (private) — 아이와 한 화면에서 즐기는 티니핑 이름 맞히기 퀴즈와 캐릭터 도감 `Codex`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/tinyping-game.svg" width="460" alt="tinyping-game progress">
 
 </details>
