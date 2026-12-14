@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/cca3bef6-33c9-4a44-9ee2-57ece2ba4adc
 
 **[NERV](https://taehyeonglim.github.io/nerv-whitepaper/)** orchestrates 40 specialized agents to run complex research workflows alongside a human through role-based coordination and autonomous MAGI cross-validation.
 
-https://github.com/user-attachments/assets/5f4ba56c-4f95-4d66-a046-1c7cd6e13fd8
+https://github.com/user-attachments/assets/6773477f-529b-453d-ac49-24b0531c0ff3
 
 ## Field results
 
