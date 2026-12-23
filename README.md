@@ -7,7 +7,7 @@
 </picture>
 
 <a href="https://taehyeonglim.github.io/nerv-whitepaper/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-whitepaper-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-whitepaper-light.svg"><img alt="NERV Whitepaper" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-whitepaper-light.svg"></picture></a>
-<a href="https://taehyeonglim.github.io/nerv-whitepaper/05-agents/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"><img alt="40 AI agents" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"></picture></a>
+<a href="https://taehyeonglim.github.io/nerv-whitepaper/05-agents/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"><img alt="39 AI agents" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-agents-light.svg"></picture></a>
 <a href="https://taehyeonglim.github.io/nerv-whitepaper/07-systems/magi-gate/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-magi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-magi-light.svg"><img alt="MAGI validation" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-magi-light.svg"></picture></a>
 <a href="https://taehyeonglim.github.io/nerv-heroines-webtoon/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-webtoon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-webtoon-light.svg"><img alt="NERV Heroines Webtoon" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/btn-webtoon-light.svg"></picture></a>
 
@@ -33,13 +33,13 @@ https://github.com/user-attachments/assets/cca3bef6-33c9-4a44-9ee2-57ece2ba4adc
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-light.svg">
-    <img alt="NERV System Whitepaper — a 40-agent AI co-scientist system" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-light.svg" width="100%">
+    <img alt="NERV System Whitepaper — a 39-agent AI co-scientist system" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/project-nerv-light.svg" width="100%">
   </picture>
 </a>
 
-**[NERV](https://taehyeonglim.github.io/nerv-whitepaper/)** orchestrates 40 specialized agents to run complex research workflows alongside a human through role-based coordination and autonomous MAGI cross-validation.
+**[NERV](https://taehyeonglim.github.io/nerv-whitepaper/)** orchestrates 39 specialized agents to run complex research workflows alongside a human through role-based coordination and autonomous MAGI cross-validation.
 
-https://github.com/user-attachments/assets/f7c408d7-840b-4df7-8de0-f9029e33f990
+https://github.com/user-attachments/assets/11f175c7-0d74-4492-8482-e0907a649c3a
 
 ## Field results
 
@@ -70,7 +70,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 
 단일 챗봇을 넘어 여러 AI 에이전트가 역할을 나누고, 도구와 기억을 사용하며, 서로의 결과를 검증하는 **AI 공동과학자 시스템**을 만들고 있습니다.
 
-- 40개 전문 에이전트 기반 NERV 시스템
+- 39개 전문 에이전트 기반 NERV 시스템
 - 역할 기반 멀티에이전트 오케스트레이션
 - MAGI 자율 교차검증과 인간 최종 통제
 - 장기 기억, 도구 사용, 구조화된 핸드오프
@@ -151,7 +151,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 <details>
 <summary><b>Private — 비공개 저장소 26개</b></summary>
 
-- **NERV** (private) — 1인 연구자를 위한 멀티에이전트 연구 보조 시스템 (40개 에이전트·7개 역할, 3-LLM 교차검증) `Claude Code`<br>
+- **NERV** (private) — 1인 연구자를 위한 멀티에이전트 연구 보조 시스템 (39개 에이전트·7개 역할, 3-LLM 교차검증) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/NERV.svg" width="460" alt="NERV progress">
 - **nerv-whitepaper** (private) — NERV 아키텍처 백서 `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/nerv-whitepaper.svg" width="460" alt="nerv-whitepaper progress">
