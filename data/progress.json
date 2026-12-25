@@ -20,6 +20,7 @@
   "kaeim-network": { "phase": 4, "status": "active" },
   "jnue-elementary": { "phase": 5, "status": "active" },
   "jnue-teacher-day": { "phase": 5, "status": "active" },
+  "ai-quote": { "phase": 4, "status": "active" },
   "NERV": { "phase": 4, "status": "active" },
   "nerv-whitepaper": { "phase": 4, "status": "active" },
   "ta-agent": { "phase": 4, "status": "active" },
