@@ -13,7 +13,13 @@
 
 </div>
 
-I build **AI co-scientists, multi-agent workflows, and autonomous validation systems**. My current project, NERV, explores what happens when AI moves beyond chat and becomes a coordinated team that can plan, use tools, preserve context, challenge its own outputs, and work alongside a human.
+I'm an educational technology researcher and assistant professor at Jeonju National University of Education, where I teach future elementary teachers. I build **AI agents for research and classrooms** that check each other's work and leave the final call to humans. My current project, NERV, explores what happens when AI moves beyond chat and becomes a coordinated team that can plan, use tools, preserve context, challenge its own outputs, and work alongside a human.
+
+전주교육대학교에서 교육공학을 연구하며 예비 초등교사를 가르칩니다. 연구와 교실을 위한 AI 에이전트를 만듭니다.
+
+1. **Research — [NERV whitepaper](https://taehyeonglim.github.io/nerv-whitepaper/)**: an AI co-scientist system of 30+ agents · 연구를 함께하는 30여 개 에이전트
+2. **Teaching — [TA Agent whitepaper](https://taehyeonglim.github.io/ta-agent-whitepaper/)**: attendance, assignments, feedback, and grades for my real classes, with my approval on every change · 실제 수업을 함께 운영하는 조교 에이전트
+3. **The field — [EdTech Oracle](https://taehyeonglim.github.io/edtech-oracle/)**: 36 pioneers of educational technology answer with cited evidence · 근거를 인용해 답하는 교육공학 위인 36인
 
 > Not another chatbot. A reliable co-intelligence system.
 
