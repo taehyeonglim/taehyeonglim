@@ -89,12 +89,6 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img alt="NERV MAGI terminal-style weekly build activity chart" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/build-activity.svg" width="100%">
 </picture>
 
----
-
-**Systems over demos · Validation over vibes · Humans in control**
-
-*Building AI that can think in teams—and knows when to ask the human.*
-
 </div>
 
 ## Open source
@@ -105,47 +99,49 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img alt="Open source — twenty-one public repositories across agents, research tools, edtech, and culture" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg" width="100%">
 </picture>
 
+**[임태형의 서재](https://taehyeonglim.github.io/taehyeong-desk/)** — 책상 위 물건을 눌러 웹북·웹툰·데이터 지도·에이전트 연구를 여는 한 페이지 포트폴리오
+
 - **[learning-map-mcp](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp)** — 한국 초등 2022 개정 교육과정 학습 그래프 MCP 서버 (성취기준 원문 수록) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/korean-elementary-learning-map-mcp.svg" width="460" alt="korean-elementary-learning-map-mcp progress">
-- **[edtech-oracle](https://github.com/taehyeonglim/edtech-oracle)** — 교육공학 위인 36인이 학술 근거를 인용하며 답하는 에이전트 시스템 `Claude Code`<br>
+- **[edtech-oracle](https://github.com/taehyeonglim/edtech-oracle)** — 교육공학 위인 36인이 학술 근거를 인용하며 답하는 에이전트 시스템 · [사이트](https://taehyeonglim.github.io/edtech-oracle/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/edtech-oracle.svg" width="460" alt="edtech-oracle progress">
-- **[agent-galaxy](https://github.com/taehyeonglim/agent-galaxy)** — AI 에이전트 팀을 살아있는 은하로 보는 제로 의존성 3D 시각화 `Claude Code`<br>
+- **[agent-galaxy](https://github.com/taehyeonglim/agent-galaxy)** — AI 에이전트 팀을 살아있는 은하로 보는 제로 의존성 3D 시각화 · [사이트](https://taehyeonglim.github.io/agent-galaxy/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/agent-galaxy.svg" width="460" alt="agent-galaxy progress">
 - **[deck-ai-usage](https://github.com/taehyeonglim/deck-ai-usage)** — Stream Deck용 AI(Claude·Codex·Gemini) 사용량 게이지 `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/deck-ai-usage.svg" width="460" alt="deck-ai-usage progress">
 - **[paper-scout](https://github.com/taehyeonglim/paper-scout)** — 결정론적 학술 API 위에서 동작하는 문헌 탐색 에이전트 (Claude Code 플러그인) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/paper-scout.svg" width="460" alt="paper-scout progress">
-- **[academic-roots](https://github.com/taehyeonglim/academic-roots)** — Vanessa P. Dennen의 학문 계보(지도교수·박사 졸업생) 시각화 `Claude Code`<br>
+- **[academic-roots](https://github.com/taehyeonglim/academic-roots)** — Vanessa P. Dennen의 학문 계보(지도교수·박사 졸업생) 시각화 · [사이트](https://taehyeonglim.github.io/academic-roots/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/academic-roots.svg" width="460" alt="academic-roots progress">
 - **[paper-verifier](https://github.com/taehyeonglim/paper-verifier)** — 원고의 통계 주장·인용 무결성을 결정론적으로 감사하는 도구 `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/paper-verifier.svg" width="460" alt="paper-verifier progress">
 - **[academic-humanizer](https://github.com/taehyeonglim/academic-humanizer)** — 통계·인용을 보존하며 학술 초안의 AI 흔적을 제거 `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/academic-humanizer.svg" width="460" alt="academic-humanizer progress">
-- **[ai-agent-teacher](https://github.com/taehyeonglim/ai-agent-teacher)** — AI 시대 교사의 6D 역량을 훈련하는 시뮬레이션 웹게임 「위임의 기술」 `Claude Code`<br>
+- **[ai-agent-teacher](https://github.com/taehyeonglim/ai-agent-teacher)** — AI 시대 교사의 6D 역량을 훈련하는 시뮬레이션 웹게임 「위임의 기술」 · [사이트](https://taehyeonglim.github.io/ai-agent-teacher/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/ai-agent-teacher.svg" width="460" alt="ai-agent-teacher progress">
-- **[k-mosaic](https://github.com/taehyeonglim/k-mosaic)** — 대한민국 다문화학생 교육통계 시각화·분석 플랫폼 `Claude Code`<br>
+- **[k-mosaic](https://github.com/taehyeonglim/k-mosaic)** — 대한민국 다문화학생 교육통계 시각화·분석 플랫폼 · [사이트](https://taehyeonglim.github.io/k-mosaic/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/k-mosaic.svg" width="460" alt="k-mosaic progress">
-- **[edtech-pantheon](https://github.com/taehyeonglim/edtech-pantheon)** — 근거 기반 교육공학 개척자 비주얼 아카이브 `Codex`<br>
+- **[edtech-pantheon](https://github.com/taehyeonglim/edtech-pantheon)** — 근거 기반 교육공학 개척자 비주얼 아카이브 · [사이트](https://taehyeonglim.github.io/edtech-pantheon/) `Codex`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/edtech-pantheon.svg" width="460" alt="edtech-pantheon progress">
-- **[esports-landscape](https://github.com/taehyeonglim/2026-esports-landscape)** — 대한민국 17개 시·도 학교 e스포츠 지형도 (공개자료 근거 중심) `Codex`<br>
+- **[esports-landscape](https://github.com/taehyeonglim/2026-esports-landscape)** — 대한민국 17개 시·도 학교 e스포츠 지형도 (공개자료 근거 중심) · [사이트](https://taehyeonglim.github.io/2026-esports-landscape/) `Codex`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/2026-esports-landscape.svg" width="460" alt="2026-esports-landscape progress">
-- **[elementary-textbook](https://github.com/taehyeonglim/korean-elementary-textbook)** — 2022 개정 교육과정 연계 무료 초등 학습지 PDF 사이트 `Codex`<br>
+- **[elementary-textbook](https://github.com/taehyeonglim/korean-elementary-textbook)** — 2022 개정 교육과정 연계 무료 초등 학습지 PDF 사이트 · [사이트](https://taehyeonglim.github.io/korean-elementary-textbook/) `Codex`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/korean-elementary-textbook.svg" width="460" alt="korean-elementary-textbook progress">
-- **[jb-edu-map](https://github.com/taehyeonglim/jb-edu-map)** — 전북 학교·교육통계를 3D 지도로 탐색·비교하는 대시보드 (지역 profile로 다른 시도 확장) `Codex` `Claude Code`<br>
+- **[jb-edu-map](https://github.com/taehyeonglim/jb-edu-map)** — 전북 학교·교육통계를 3D 지도로 탐색·비교하는 대시보드 (지역 profile로 다른 시도 확장) · [사이트](https://jb-edu-map.vercel.app) `Codex` `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jb-edu-map.svg" width="460" alt="jb-edu-map progress">
-- **[k-hiphop-map](https://github.com/taehyeonglim/k-hiphop-map)** — 녹음 크레딧으로 연결한 한국 힙합 협업 네트워크 아카이브 「한국힙합지도」 `Codex`<br>
+- **[k-hiphop-map](https://github.com/taehyeonglim/k-hiphop-map)** — 녹음 크레딧으로 연결한 한국 힙합 협업 네트워크 아카이브 「한국힙합지도」 · [사이트](https://k-hiphop-map.vercel.app) `Codex`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/k-hiphop-map.svg" width="460" alt="k-hiphop-map progress">
-- **[ww2](https://github.com/taehyeonglim/ww2)** — 8세 어린이를 위한 태평양 전쟁 역사 학습 사이트 「태평양 대작전」 `Claude Code`<br>
+- **[ww2](https://github.com/taehyeonglim/ww2)** — 8세 어린이를 위한 태평양 전쟁 역사 학습 사이트 「태평양 대작전」 · [사이트](https://taehyeonglim.github.io/ww2/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/ww2.svg" width="460" alt="ww2 progress">
-- **[military-otaku](https://github.com/taehyeonglim/military-otaku)** — 1939~1945 유럽·태평양 전선의 결전과 육·해·공 무기 36종을 고증한 2차 세계대전 인터랙티브 아카이브 `Antigravity`<br>
+- **[military-otaku](https://github.com/taehyeonglim/military-otaku)** — 1939~1945 유럽·태평양 전선의 결전과 육·해·공 무기 36종을 고증한 2차 세계대전 인터랙티브 아카이브 · [사이트](https://taehyeonglim.github.io/military-otaku/) `Antigravity`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/military-otaku.svg" width="460" alt="military-otaku progress">
-- **[odyssey](https://github.com/taehyeonglim/odyssey)** — 호메로스 《일리아드》·《오디세이아》의 서사를 탐험하는 인터랙티브 고전 아카이브 `Antigravity`<br>
+- **[odyssey](https://github.com/taehyeonglim/odyssey)** — 호메로스 《일리아드》·《오디세이아》의 서사를 탐험하는 인터랙티브 고전 아카이브 · [사이트](https://taehyeonglim.github.io/odyssey/) `Antigravity`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/odyssey.svg" width="460" alt="odyssey progress">
-- **[kaeim-network](https://github.com/taehyeonglim/kaeim-network)** — 『교육정보미디어연구』 연구자·연구분야·공저·인용 네트워크 시각화 `Codex`<br>
+- **[kaeim-network](https://github.com/taehyeonglim/kaeim-network)** — 『교육정보미디어연구』 연구자·연구분야·공저·인용 네트워크 시각화 · [사이트](https://taehyeonglim.github.io/kaeim-network/) `Codex`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/kaeim-network.svg" width="460" alt="kaeim-network progress">
-- **[jnue-elementary](https://github.com/taehyeonglim/jnue-elementary)** — 전주교대 초등교육과 LAMP 전공홍보 랜딩페이지 `Claude Code`<br>
+- **[jnue-elementary](https://github.com/taehyeonglim/jnue-elementary)** — 전주교대 초등교육과 LAMP 전공홍보 랜딩페이지 · [사이트](https://taehyeonglim.github.io/jnue-elementary/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-elementary.svg" width="460" alt="jnue-elementary progress">
-- **[jnue-teacher-day](https://github.com/taehyeonglim/jnue-teacher-day)** — 전주교대 초등교육과 신입생 전공탐색 체험 「오늘 하루, 내가 담임선생님」 `Claude Code`<br>
+- **[jnue-teacher-day](https://github.com/taehyeonglim/jnue-teacher-day)** — 전주교대 초등교육과 신입생 전공탐색 체험 「오늘 하루, 내가 담임선생님」 · [사이트](https://taehyeonglim.github.io/jnue-teacher-day/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-teacher-day.svg" width="460" alt="jnue-teacher-day progress">
 
 <details>
@@ -205,3 +201,13 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/edtech-historytoon.svg" width="460" alt="edtech-historytoon progress">
 
 </details>
+
+<div align="center">
+
+---
+
+**Systems over demos · Validation over vibes · Humans in control**
+
+*Building AI that can think in teams—and knows when to ask the human.*
+
+</div>
