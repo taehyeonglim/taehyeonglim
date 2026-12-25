@@ -101,6 +101,9 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 
 **[임태형의 서재](https://taehyeonglim.github.io/taehyeong-desk/)** — 책상 위 물건을 눌러 웹북·웹툰·데이터 지도·에이전트 연구를 여는 한 페이지 포트폴리오
 
+<details>
+<summary><b>Public — 공개 저장소 21개</b></summary>
+
 - **[learning-map-mcp](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp)** — 한국 초등 2022 개정 교육과정 학습 그래프 MCP 서버 (성취기준 원문 수록) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/korean-elementary-learning-map-mcp.svg" width="460" alt="korean-elementary-learning-map-mcp progress">
 - **[edtech-oracle](https://github.com/taehyeonglim/edtech-oracle)** — 교육공학 위인 36인이 학술 근거를 인용하며 답하는 에이전트 시스템 · [사이트](https://taehyeonglim.github.io/edtech-oracle/) `Claude Code`<br>
@@ -143,6 +146,8 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-elementary.svg" width="460" alt="jnue-elementary progress">
 - **[jnue-teacher-day](https://github.com/taehyeonglim/jnue-teacher-day)** — 전주교대 초등교육과 신입생 전공탐색 체험 「오늘 하루, 내가 담임선생님」 · [사이트](https://taehyeonglim.github.io/jnue-teacher-day/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-teacher-day.svg" width="460" alt="jnue-teacher-day progress">
+
+</details>
 
 <details>
 <summary><b>Private — 비공개 저장소 26개</b></summary>
