@@ -110,7 +110,7 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 <details>
 <summary><b>Public — 공개 저장소 21개</b></summary>
 
-- **[learning-map-mcp](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp)** — 한국 초등 2022 개정 교육과정 학습 그래프 MCP 서버 (성취기준 원문 수록) `Claude Code`<br>
+- **[learning-map-mcp](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp)** — [DECK](https://github.com/DECK6/korean-elementary-learning-map)이 만든 한국 초등 2022 개정 교육과정 학습 그래프를 AI가 조회하게 해 주는 MCP 서버 (성취기준 원문 수록) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/korean-elementary-learning-map-mcp.svg" width="460" alt="korean-elementary-learning-map-mcp progress">
 - **[edtech-oracle](https://github.com/taehyeonglim/edtech-oracle)** — 교육공학 위인 36인이 학술 근거를 인용하며 답하는 에이전트 시스템 · [사이트](https://taehyeonglim.github.io/edtech-oracle/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/edtech-oracle.svg" width="460" alt="edtech-oracle progress">
