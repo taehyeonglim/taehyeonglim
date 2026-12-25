@@ -102,13 +102,13 @@ Peer-reviewed research produced with — and about — the co-scientist system:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg">
-  <img alt="Open source — twenty-one public repositories across agents, research tools, edtech, and culture" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg" width="100%">
+  <img alt="Open source — twenty-two public repositories across agents, research tools, edtech, and culture" src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/main/assets/open-source-light.svg" width="100%">
 </picture>
 
 **[임태형의 서재](https://taehyeonglim.github.io/taehyeong-desk/)** — 책상 위 물건을 눌러 웹북·웹툰·데이터 지도·에이전트 연구를 여는 한 페이지 포트폴리오
 
 <details>
-<summary><b>Public — 공개 저장소 21개</b></summary>
+<summary><b>Public — 공개 저장소 22개</b></summary>
 
 - **[learning-map-mcp](https://github.com/taehyeonglim/korean-elementary-learning-map-mcp)** — [DECK](https://github.com/DECK6/korean-elementary-learning-map)이 만든 한국 초등 2022 개정 교육과정 학습 그래프를 AI가 조회하게 해 주는 MCP 서버 (성취기준 원문 수록) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/korean-elementary-learning-map-mcp.svg" width="460" alt="korean-elementary-learning-map-mcp progress">
@@ -152,6 +152,8 @@ Peer-reviewed research produced with — and about — the co-scientist system:
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-elementary.svg" width="460" alt="jnue-elementary progress">
 - **[jnue-teacher-day](https://github.com/taehyeonglim/jnue-teacher-day)** — 전주교대 초등교육과 신입생 전공탐색 체험 「오늘 하루, 내가 담임선생님」 · [사이트](https://taehyeonglim.github.io/jnue-teacher-day/) `Claude Code`<br>
   <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/jnue-teacher-day.svg" width="460" alt="jnue-teacher-day progress">
+- **[ai-quote](https://github.com/taehyeonglim/ai-quote)** — 에이전트들이 찾고 교차검증한 AI 발언을 원문·출처와 함께 읽는 한국어 아카이브 「AI Quote」 · [사이트](https://taehyeonglim.github.io/ai-quote/) `Codex`<br>
+  <img src="https://raw.githubusercontent.com/taehyeonglim/taehyeonglim/output/progress/ai-quote.svg" width="460" alt="ai-quote progress">
 
 </details>
 
